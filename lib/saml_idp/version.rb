@@ -1,3 +1,3 @@
 module SamlIdp
-  VERSION = '0.25.3-18f'.freeze
+  VERSION = '0.26.1-18f'.freeze
 end
