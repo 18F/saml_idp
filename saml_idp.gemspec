@@ -34,7 +34,7 @@ Gem::Specification.new do |s|
   s.add_development_dependency('capybara', '~> 3.40')
   s.add_development_dependency('listen')
   s.add_development_dependency 'pry-byebug'
-  s.add_development_dependency('rails', '~> 7.1')
+  s.add_development_dependency('rails', '~> 8.1.0')
   s.add_development_dependency 'rake'
   s.add_development_dependency 'rspec'
   s.add_development_dependency 'rubocop', '1.62.0'
